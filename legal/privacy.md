@@ -43,7 +43,7 @@ Your data is stored encrypted on your phone. When you have an account, a copy is
 | Service | What it does | Location |
 | --- | --- | --- |
 | Supabase | Accounts and database | Sydney, Australia |
-| PowerSync | Syncs data between your phone and the database | [to confirm] |
+| PowerSync | Syncs data between your phone and the database | Sydney, Australia |
 | GitHub | Stores encrypted nightly backups | United States |
 | RevenueCat | Manages subscription status | United States |
 | Apple and Google | Sign-in, if you choose them; app distribution | Various |
