@@ -1,6 +1,6 @@
 # Vaskor privacy policy
 
-Last updated: 12 December 2026
+Last updated: 18 December 2026
 
 Vaskor keeps your training data private: we use it only to run the app for you, we never sell it, and you can export or delete it at any time.
 
@@ -26,6 +26,8 @@ We do not collect your precise location, contacts, photos, or advertising identi
 
 Some training and body information may count as health information under Australian privacy law. We collect it only with your consent, which you give when you create your account, and only to provide the app's features.
 
+If you share a workout or program by link, we keep a copy of it with your first name, and anyone with the link can see them.
+
 ## 4. How we use it
 
 - To run your account and sync your data between your devices.
@@ -45,6 +47,7 @@ Your data is stored encrypted on your phone. When you have an account, a copy is
 | Supabase | Accounts and database | Sydney, Australia |
 | PowerSync | Syncs data between your phone and the database | Sydney, Australia |
 | GitHub | Stores encrypted nightly backups | United States |
+| Cloudflare | Hosts the pages for shared workout links | Global |
 | RevenueCat | Manages subscription status | United States |
 | Apple and Google | Sign-in, if you choose them; app distribution | Various |
 
@@ -52,7 +55,7 @@ Some of these services operate outside Australia. We use providers with recognis
 
 ## 6. How long we keep it
 
-We keep your data while your account exists. When you delete your account, we delete your cloud data within 30 days. Encrypted backups are kept for up to 12 months and then deleted, so a copy may remain in a backup until then.
+We keep your data while your account exists. When you delete your account, we delete your cloud data within 30 days. Encrypted backups are kept for up to 12 months and then deleted, so a copy may remain in a backup until then. Workouts you've shared by link stay available to people with the link, without your name.
 
 ## 7. Your choices and rights
 
